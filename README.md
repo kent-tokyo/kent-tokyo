@@ -17,6 +17,7 @@ Rust engineer in Tokyo — building tools for problems nobody else has fixed yet
 ## Projects　- Analytics & Infrastructure
 | Project | Description |
 |---|---|
+| [hoppin](https://github.com/kent-tokyo/hoppin) | A lightweight, fast, multilingual ETL tool written in Rust, designed as a migration target for Apache Hop.|
 | [risksieve](https://github.com/kent-tokyo/risksieve) | Finite-sample and anytime-valid conformal risk control certificates for predictions and decisions. |
 | [quietset](https://github.com/kent-tokyo/quietset) | Model-agnostic stability filtering for noisy labels, scores, seeds, budgets, models, and evaluators. |
 | [veridict](https://github.com/kent-tokyo/veridict) | Statistical regression gate for comparing candidate vs baseline results (win-rate, Elo, SPRT, bootstrap CI) |
@@ -27,5 +28,5 @@ Rust engineer in Tokyo — building tools for problems nobody else has fixed yet
 ## Projects　- Music library
 | Project | Description |
 |---|---|
-| [mokuren](https://github.com/kent-tokyo/mokuren) | a fast, explainable symbolic composition engine for exploring music-theoretic decisions. |
 | [acorde](https://github.com/kent-tokyo/acorde) | Platform-agnostic music score library — umbrella crate re-exporting acorde-core, acorde-io, acorde-layout. |
+| [mokuren](https://github.com/kent-tokyo/mokuren) | a fast, explainable symbolic composition engine for exploring music-theoretic decisions. |
