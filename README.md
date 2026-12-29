@@ -9,24 +9,19 @@ Rust engineer in Tokyo — building tools for problems nobody else has fixed yet
 | Project | Description |
 |---|---|
 | [chematic](https://github.com/kent-tokyo/chematic) | A pure-Rust cheminformatics library targeting RDKit feature parity — zero C/C++ by default. |
-| [yomitoki](https://github.com/kent-tokyo/yomitoki) | Fast, explainable, route-free molecular synthesizability diagnostics.|
+| [chemilva](https://github.com/kent-tokyo/chemilva) | MHLW standard JSON bidirectional converter — multi-country regulatory format support. |
 | [renkin](https://github.com/kent-tokyo/renkin) | retrosynthesis engine that automatically discovers optimal chemical reaction routes from a target molecule back to cheap, commercially available starting materials.|
-| [masstrust](https://github.com/kent-tokyo/masstrust) | Calibrated trust and abstention for MS/MS molecular annotations.|
-| [sdsforge](https://github.com/kent-tokyo/sdsforge) | MHLW standard JSON bidirectional converter — multi-country regulatory format support. |
 
 ## Projects　- Analytics & Infrastructure
 | Project | Description |
 |---|---|
+| [elixcee](https://github.com/kent-tokyo/elixcee) | Headless Excel workbook automation in Rust and Python. Edit .xlsx/.xlsm files, recalculate supported formulas, and run or diagnose data-processing VBA without Microsoft Excel.|
 | [hoppin](https://github.com/kent-tokyo/hoppin) | A lightweight, fast, multilingual ETL tool written in Rust, designed as a migration target for Apache Hop.|
-| [risksieve](https://github.com/kent-tokyo/risksieve) | Finite-sample and anytime-valid conformal risk control certificates for predictions and decisions. |
-| [quietset](https://github.com/kent-tokyo/quietset) | Model-agnostic stability filtering for noisy labels, scores, seeds, budgets, models, and evaluators. |
-| [veridict](https://github.com/kent-tokyo/veridict) | Statistical regression gate for comparing candidate vs baseline results (win-rate, Elo, SPRT, bootstrap CI) |
-| [lineprior](https://github.com/kent-tokyo/lineprior) | Rust library and CLI for building domain-agnostic action priors from historical action sequences. |
-| [causasv](https://github.com/kent-tokyo/causasv) | Causal feature attribution via Asymmetric Shapley Values (ASV). |
-| [shohei](https://github.com/kent-tokyo/shohei) | DNS diagnostic CLI — DNSSEC chain visualization, iterative trace, DoH/DoT |
+| [abmseed](https://github.com/kent-tokyo/abmseed) | Agent-based modeling (ABM) and simulation library in Rust with Python and WebAssembly bindings. |
 
-## Projects　- Music library
+## Projects　- Music and Game library
 | Project | Description |
 |---|---|
+| [sekirei](https://github.com/kent-tokyo/sekirei) | Rust-based shogi AI engine exploring speculative parallel search and NNUE-style evaluation. Aiming for competitive strength on floodgate. |
 | [acorde](https://github.com/kent-tokyo/acorde) | Platform-agnostic music score library — umbrella crate re-exporting acorde-core, acorde-io, acorde-layout. |
 | [mokuren](https://github.com/kent-tokyo/mokuren) | a fast, explainable symbolic composition engine for exploring music-theoretic decisions. |
