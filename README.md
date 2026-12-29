@@ -9,7 +9,7 @@ Rust engineer in Tokyo — building tools for problems nobody else has fixed yet
 | Project | Description |
 |---|---|
 | [chematic](https://github.com/kent-tokyo/chematic) | A pure-Rust cheminformatics library targeting RDKit feature parity — zero C/C++ by default. |
-| [chemilva](https://github.com/kent-tokyo/chemilva) | MHLW standard JSON bidirectional converter — multi-country regulatory format support. |
+| [chemilva](https://github.com/kent-tokyo/chemilva) | Offline checks for chemical regulation, SDS, GHS and mixtures, with sources and dates. Rust, Python and CLI. |
 | [renkin](https://github.com/kent-tokyo/renkin) | retrosynthesis engine that automatically discovers optimal chemical reaction routes from a target molecule back to cheap, commercially available starting materials.|
 
 ## Projects　- Analytics & Infrastructure
